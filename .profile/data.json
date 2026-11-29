@@ -1,17 +1,17 @@
 {
- "key": "eeea7c16",
+ "key": "635ae",
  "stars": 7,
- "contributions": 205,
- "repos": 6,
+ "contributions": 211,
+ "repos": 7,
  "followers": 3,
  "languages": [
   [
    "JavaScript",
-   8960054
+   8990610
   ],
   [
    "HTML",
-   1194085
+   1322724
   ],
   [
    "CSS",
@@ -95,7 +95,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 6,
     "day": 29,
     "today": true
    },
@@ -108,7 +108,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 4
  },
  "pins": [],
@@ -147,6 +147,15 @@
    "fork": false,
    "stars": 1,
    "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "thereisnogamebcjsdelivrsucks",
+   "url": "https://github.com/Kitaylena/thereisnogamebcjsdelivrsucks",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
    "topics": []
   },
   {
