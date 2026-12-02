@@ -1,5 +1,5 @@
 {
- "key": "7819e81c",
+ "key": "8f76e5f",
  "stars": 7,
  "contributions": 215,
  "repos": 7,
@@ -11,7 +11,7 @@
   ],
   [
    "HTML",
-   1322117
+   1322629
   ],
   [
    "CSS",
@@ -107,16 +107,20 @@
    {
     "c": 0,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 4
  },
  "pins": [],
