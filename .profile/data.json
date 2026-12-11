@@ -1,5 +1,5 @@
 {
- "key": "adf7fcfc",
+ "key": "d246eddb",
  "stars": 8,
  "contributions": 162,
  "repos": 7,
@@ -117,9 +117,13 @@
    {
     "c": 0,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
