@@ -1,5 +1,5 @@
 {
- "key": "cda31267",
+ "key": "f1f20346",
  "stars": 9,
  "contributions": 136,
  "repos": 7,
@@ -117,9 +117,13 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
